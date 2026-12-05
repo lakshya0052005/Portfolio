@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#070B19" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <path d="M18 19V45H31" stroke="#F8FAFC" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M46 25C44.2 21.6 40.8 19.5 36.8 19.5C30.8 19.5 26.5 24.4 26.5 32C26.5 39.6 30.8 44.5 37.2 44.5C42.6 44.5 46.5 41 46.5 35.5V33H37.5" stroke="url(#accentGrad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="26" y1="19" x2="47" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA" />
+      <stop offset="1" stop-color="#818CF8" />
+    </linearGradient>
+  </defs>
+</svg>
